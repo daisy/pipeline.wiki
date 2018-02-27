@@ -17,7 +17,7 @@
     * [[Web Service API|WebServiceAPI]]
   * [[Issue Tracker|http://daisy.github.io/pipeline/Get-Help/Issue-Tracker.html]]
   * [[Forums|http://www.daisy.org/forums/pipeline-2]]
-* [[Contribute|Contribute]]
+* [[Contribute​|Contribute]]
   * [[Source Code|https://github.com/daisy/pipeline]]
   * [[Developers Mailing List|https://groups.google.com/forum/#!forum/daisy-pipeline-dev]]
   * [[Developer Guide|Developer-Guide]]
