@@ -3,7 +3,7 @@ This page is being worked on at the moment. Please check back on this page later
 ---
 
 what can a module contain / API of a module
-- "resources API": catalog.xml maps public URIs to file paths within module
+- "resources API": catalog.xml maps public URIs to file paths within the module
   - library.xpl
   - library.xsl
   - other
