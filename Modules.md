@@ -16,6 +16,16 @@ what can a module contain / API of a module
     - ...
   - other
 
-files
-- pom.xml
-- catalog.xml
+pom.xml
+- modules-parent
+- dependencies (compile/provided/runtime/test)
+- properties
+  - expose-services
+
+catalog.xml
+- based on XML Catalogs: https://www.oasis-open.org/committees/download.php/14810/xml-catalogs.pdf
+- with extensions (for compile time processing)
+
+Pipeline script definition file: see [XProcExtensions](XProcExtensions.md)
+
+XProcSpec: see [Testing](Testing.md)
