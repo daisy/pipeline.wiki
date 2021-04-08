@@ -26,6 +26,6 @@ catalog.xml
 - based on XML Catalogs: https://www.oasis-open.org/committees/download.php/14810/xml-catalogs.pdf
 - with extensions (for compile time processing)
 
-Pipeline script definition file: see [XProcExtensions](XProcExtensions.md)
+Pipeline script definition file: see [XProcExtensions](XProcExtensions)
 
-XProcSpec: see [Testing](Testing.md)
+XProcSpec: see [Testing](Testing)
